@@ -9,7 +9,8 @@ It is specifically designed to be used following an amount of social engineering
 •	Add special characters
 •	Replace letters with special characters (e.g. s with $)
 •	Replace letters with numbers (e.g. o with 0)
-•	Add common number formats (including ddmm formats) at beginning and end of password (American date format of mmdd to follow in future release)
+•	Add common number formats at beginning and end of password
+•	Add dates at beginning and end of password (UK ddmm format, American mmdd format or both)
 •	Reverse passwords
 •	Where multiple strings entered, create various combinations. E.g. word1andword2, word1_word2, word1 word 2 etc.)
 •	Create passwords of a minimum length (e.g. Facebook passwords are min 8 chars).
